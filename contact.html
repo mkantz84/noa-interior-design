@@ -4,40 +4,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>צור קשר | נעה – ייעוץ תכנוני לפני שיפוץ</title>
+  <title>יצירת קשר | נעה – ייעוץ אדריכלי אונליין</title>
   <meta name="description"
-    content="ייעוץ תכנוני ממוקד אונליין לפני שיפוץ – מטבח, חדר רחצה, נגרות, העמדת ריהוט וחלוקת חלל.">
+    content="קביעת פגישת ייעוץ אדריכלי אונליין עם נעה: בחירת סוג הייעוץ, שאלון קצר ושליחת תוכנית, מידות או תמונות של החלל.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100;200;300;400&family=Bellefair&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 
 <body>
   <section class="page-head">
     <div class="wrap split top">
-      <div><span class="label r">צור קשר</span>
-        <h1 class="r">יש לכם תכנית ואתם רוצים לבדוק אותה?</h1>
-        <p class="lead r">שלחו לי כמה מילים על הפרויקט, תכנית או תמונות של החלל, ואחזור אליכם כדי לבדוק איזה סוג ייעוץ
-          מתאים.</p>
-        <p class="r" style="margin-top:1.4rem">מייל: <a class="link"
+      <div>
+        <span class="label r">יצירת קשר</span>
+        <h1 class="r">לקביעת פגישת ייעוץ אונליין.</h1>
+        <p class="lead r">בחרו את סוג הייעוץ, מלאו שאלון קצר וצרפו תוכנית, מידות או תמונות של החלל — ואחזור אליכם לתיאום מועד ולהגדרת היקף הפגישה.</p>
+        <p class="r" style="margin-top:1.6rem">מייל: <a class="link"
             href="mailto:noa61284@gmail.com">noa61284@gmail.com</a> · טלפון: <a class="link"
             href="tel:0522666425">052-2666425</a></p>
-        <p class="r" style="margin-top:2.4rem"><a class="btn" data-wa target="_blank" href="#">שלחו לי WhatsApp</a></p>
+        <p class="r" style="margin-top:2.4rem;display:flex;flex-wrap:wrap;gap:18px;align-items:center">
+          <a class="btn" data-wa target="_blank" rel="noopener" href="#">שלחו לי WhatsApp</a>
+          <a class="link" href="faq.html">לשאלות נפוצות</a>
+        </p>
       </div>
       <form class="form r" action="https://formspree.io/f/xwlpdegd" method="POST" enctype="multipart/form-data"
         style="padding-top:20px">
-        <span class="label" style="margin:0">או השאירו פרטים</span>
-        <label>שם<input name="name" required></label>
-        <label>טלפון<input name="phone" type="tel" required></label>
-        <label>במה תרצו להתייעץ?<textarea name="message" rows="3"></textarea></label>
-        <label>העלאת תכנית / תמונות<input name="files" type="file" multiple accept="image/*,.pdf"></label>
-        <div><button class="btn" type="submit">שליחה</button></div>
+        <span class="label" style="margin:0">שאלון קצר ושליחת חומרים</span>
+        <label>שם מלא<input name="name" autocomplete="name" required></label>
+        <label>טלפון<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>אימייל (לקבלת הסיכום והסקיצה)<input name="email" type="email" autocomplete="email" required></label>
+        <label>סוג הייעוץ
+          <select name="service" id="service-select" required>
+            <option value="" disabled selected>בחרו סוג ייעוץ...</option>
+            <option value="plan">01 · ייעוץ לתוכנית קיימת</option>
+            <option value="space">02 · ייעוץ לתכנון חלל</option>
+            <option value="materials">03 · ייעוץ לבחירת חומרים, צבעים ופרטים עיצוביים</option>
+            <option value="unsure">עדיין לא בטוח/ה – אשמח להכוונה</option>
+          </select>
+        </label>
+        <label>באיזה שלב אתם נמצאים?
+          <select name="stage">
+            <option value="" selected>בחרו שלב (אופציונלי)</option>
+            <option value="before">לפני שיפוץ / בשלב התכנון</option>
+            <option value="during">במהלך שיפוץ</option>
+            <option value="refresh">ריענון / בחירת חומרים וריהוט</option>
+          </select>
+        </label>
+        <label>ספרו בקצרה על החלל, הצרכים וההתלבטויות שלכם<textarea name="message" rows="4"></textarea></label>
+        <label>העלאת תוכנית, מידות או תמונות של החלל<input name="files" type="file" multiple accept="image/*,.pdf"></label>
+        <div><button class="btn" type="submit">שליחה ותיאום פגישה</button></div>
       </form>
     </div>
   </section>
-  <script src="main.js"></script>
+  <script src="main.js?v=5"></script>
 </body>
 
 </html>
